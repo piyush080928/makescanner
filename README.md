@@ -1,6 +1,6 @@
 QR Code Generator
 
-A simple and responsive QR Code Generator built with React, Tailwind CSS, and React Hook Form with Yup validation.
+responsive QR Code Generator built with React, Tailwind CSS, and React Hook Form with Yup validation.
 
 Features
 
@@ -25,3 +25,6 @@ React Hook Form + Yup
 React Router DOM
 
 React Icons
+
+
+CLICK TO VISIT https://makescanner.vercel.app/
